@@ -1,0 +1,25 @@
+session_id,recorded_on,agent_code,ward,assigned_scale,phone,events,field_note
+S01,2026-11-24,AG-0417,W07,H30K0417,"Android 13 phone, 4 GB RAM",92,"Normal round. Two newspaper bags, one after the other."
+S02,2026-11-24,AG-0388,W03,H30K0388,"Android 10 phone, 3 GB RAM",145,Older phone. The Bluetooth log shows pieces of frames and some noise after connecting.
+S03,2026-11-25,AG-0502,W11,H30K0502,"Android 12 phone, 4 GB RAM",147,Technician pressed Tare in the sniffer app at the start. Agent put a second cardboard bundle on the hook without taking the first one off.
+S04,2026-11-25,AG-0129,W15,H30K0129,"Android 11 phone, 3 GB RAM",72,Scale display showed 'lb' after a battery change.
+S05,2026-11-26,AG-0611,W18,H30K0611,"Android 14 phone, 6 GB RAM",199,One very heavy iron-scrap sack. The agent split it into two after the scale complained.
+S06,2026-11-26,AG-0274,W05,H30K0274,"Android 12 phone, 4 GB RAM",77,Agent borrowed a scale from the next ward because his own was charging.
+S07,2026-11-27,AG-0417,W07,H30K0417,"Android 13 phone, 4 GB RAM",187,"Busy market street, lots of other Bluetooth devices around."
+S08,2026-11-27,AG-0388,W03,H30K0388,"Android 10 phone, 3 GB RAM",166,Agent walked to the gate with the phone twice while the sack was still hanging.
+S09,2026-11-28,AG-0502,W11,H30K0502,"Android 12 phone, 4 GB RAM",199,The phone lost the scale for a moment while a bag was hanging. The agent weighed the same bag again.
+S10,2026-11-28,AG-0129,W15,H30K0129,"Android 11 phone, 3 GB RAM",177,Scale came back from the vendor with new firmware. The log has some frame types we have not seen before.
+S11,2026-11-29,AG-0611,W18,H30K0611,"Android 14 phone, 6 GB RAM",112,"Spare scale from the store room, never updated."
+S12,2026-11-29,AG-0274,W05,H30K0274,"Android 12 phone, 4 GB RAM",143,"Agent pressed the HOLD key on the scale while the bag was still moving, then released it."
+S13,2026-11-30,AG-0417,W07,H30K0417,"Android 13 phone, 4 GB RAM",123,Last round of the day; the scale had not been charged.
+S14,2026-11-30,AG-0388,W03,H30K0388,"Android 10 phone, 3 GB RAM",126,Scale was dropped on the road last week. It showed 'Err 4' during the second bag.
+S15,2026-12-01,AG-0502,W11,H30K0502,"Android 12 phone, 4 GB RAM",160,Cold morning. After the first bag the display did not come back to zero; the technician sent Tare.
+S16,2026-12-01,AG-0129,W15,H30K0129,"Android 11 phone, 3 GB RAM",202,"Small items: a bag of bottle caps, a few cans, then a carton was added to the cans on the hook."
+S17,2026-12-02,AG-0611,W18,H30K0611,"Android 9 phone, 2 GB RAM",216,Very old phone with a noisy Bluetooth chip.
+S18,2026-12-02,AG-0274,W05,H30K0274,"Android 12 phone, 4 GB RAM",109,New cloth sling on the hook. The technician sent Tare after the agent noticed the display.
+S19,2026-11-18,AG-0417,W07,H30K0417,"Android 13 phone, 4 GB RAM",72,Dispute D1. Newspaper only.
+S20,2026-11-19,AG-0388,W03,H30K0388,"Android 10 phone, 3 GB RAM",135,Dispute D2. Cardboard only.
+S21,2026-11-19,AG-0129,W15,H30K0129,"Android 11 phone, 3 GB RAM",67,Dispute D3. Newspaper only.
+S22,2026-11-20,AG-0502,W11,H30K0502,"Android 12 phone, 4 GB RAM",67,Dispute D4. Aluminium cans only.
+S23,2026-11-21,AG-0611,W18,H30K0611,"Android 14 phone, 6 GB RAM",68,Dispute D5. PET bottles only.
+S24,2026-11-22,AG-0274,W05,H30K0274,"Android 12 phone, 4 GB RAM",112,Dispute D6. Newspaper only.

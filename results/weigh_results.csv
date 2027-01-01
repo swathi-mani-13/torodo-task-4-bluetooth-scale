@@ -1,0 +1,2 @@
+session_id,scale_serial,firmware,frames_ok,bad_checksum,bytes_discarded,duplicates,frames_lost,unknown_frames,locks_kept,locks_cancelled,final_state,warnings
+S01,H30K0417,1.3,91,0,0,0,0,0,4220;1870,0,IDLE,

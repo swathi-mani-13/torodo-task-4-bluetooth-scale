@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" width="1000" height="720" font-family="Arial, Helvetica, sans-serif">
+  <title>Taraazu Agent - Weigh screen wireframe (three states)</title>
+  <desc>Wireframe for Torodo Task 4. Left: a locked weight. Middle: the scale is not at zero and the app retries a lost link. Right: somebody else's scale. Fictional organisation; layout guide only.</desc>
+  <rect width="1000" height="720" fill="#f6f3ee"/>
+  <text x="500" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="#2b2b2b">Weigh screen - wireframe (not to scale, no final colours)</text>
+
+  <!-- Phone 1: LOCKED -->
+  <g transform="translate(20,50)">
+    <rect x="0" y="0" width="300" height="640" rx="28" fill="#fff" stroke="#555" stroke-width="2"/>
+    <rect x="12" y="40" width="276" height="40" fill="#faf7f2" stroke="#ddd"/>
+    <text x="24" y="65" font-size="13" fill="#2f6b4f">&lt; Back</text>
+    <text x="110" y="65" font-size="15" font-weight="bold" fill="#2b2b2b">Weigh</text>
+    <text x="24" y="102" font-size="11" fill="#777">Scale H30K0417 - connected</text>
+    <g font-size="11">
+      <rect x="24" y="112" width="44" height="26" rx="13" fill="#2f6b4f"/><text x="46" y="129" text-anchor="middle" fill="#fff">NP</text>
+      <rect x="74" y="112" width="44" height="26" rx="13" fill="#fff" stroke="#bbb"/><text x="96" y="129" text-anchor="middle">CB</text>
+      <rect x="124" y="112" width="44" height="26" rx="13" fill="#fff" stroke="#bbb"/><text x="146" y="129" text-anchor="middle">PET</text>
+      <rect x="174" y="112" width="44" height="26" rx="13" fill="#fff" stroke="#bbb"/><text x="196" y="129" text-anchor="middle">ALU</text>
+      <rect x="224" y="112" width="52" height="26" rx="13" fill="#fff" stroke="#bbb"/><text x="250" y="129" text-anchor="middle">more</text>
+    </g>
+    <rect x="24" y="152" width="252" height="150" rx="16" fill="#eef5f0" stroke="#2f6b4f"/>
+    <text x="150" y="232" text-anchor="middle" font-size="48" font-weight="bold" fill="#1d1d1d">4.220 kg</text>
+    <text x="150" y="275" text-anchor="middle" font-size="16" fill="#1d1d1d">[lock] Locked</text>
+    <text x="150" y="330" text-anchor="middle" font-size="14" fill="#333">Locked. Add it to the pickup.</text>
+    <rect x="24" y="350" width="252" height="56" rx="12" fill="#2f6b4f"/>
+    <text x="150" y="384" text-anchor="middle" font-size="17" font-weight="bold" fill="#fff">Add to pickup</text>
+    <text x="150" y="432" text-anchor="middle" font-size="13" fill="#2f6b4f" text-decoration="underline">Type the weight instead</text>
+    <text x="24" y="462" font-size="12" fill="#555">Lines: 2   Typed lines today: 0</text>
+    <rect x="24" y="476" width="252" height="120" rx="8" fill="#fafafa" stroke="#ddd" stroke-dasharray="4 3"/>
+    <text x="34" y="496" font-size="12" font-weight="bold" fill="#555">Details (last 5 commands)</text>
+    <text x="34" y="516" font-size="11" fill="#666">GET_INFO #1 - answered (INFO)</text>
+    <text x="34" y="534" font-size="11" fill="#666">TARE #2 - resend 2</text>
+    <text x="34" y="552" font-size="11" fill="#666">TARE #2 - ACK OK</text>
+    <text x="34" y="580" font-size="10" fill="#999">frames 412, bad CRC 0, lost 0</text>
+    <text x="150" y="625" text-anchor="middle" font-size="12" fill="#555">State: LOCKED</text>
+  </g>
+
+  <!-- Phone 2: NEEDS_ZERO and reconnecting -->
+  <g transform="translate(350,50)">
+    <rect x="0" y="0" width="300" height="640" rx="28" fill="#fff" stroke="#555" stroke-width="2"/>
+    <rect x="12" y="40" width="276" height="40" fill="#faf7f2" stroke="#ddd"/>
+    <text x="24" y="65" font-size="13" fill="#2f6b4f">&lt; Back</text>
+    <text x="110" y="65" font-size="15" font-weight="bold" fill="#2b2b2b">Weigh</text>
+    <rect x="24" y="92" width="252" height="34" rx="8" fill="#fff4e0" stroke="#c98a1a"/>
+    <text x="36" y="114" font-size="12" fill="#5a3b00">[!] Battery low (12%). Charge it tonight.</text>
+    <rect x="24" y="152" width="252" height="150" rx="16" fill="#fafafa" stroke="#999"/>
+    <text x="150" y="232" text-anchor="middle" font-size="48" font-weight="bold" fill="#1d1d1d">0.350 kg</text>
+    <text x="150" y="275" text-anchor="middle" font-size="16" fill="#1d1d1d">[!] Not at zero</text>
+    <text x="150" y="330" text-anchor="middle" font-size="13" fill="#333">Take everything off the hook, then press Zero.</text>
+    <rect x="24" y="350" width="252" height="56" rx="12" fill="#fff" stroke="#2f6b4f" stroke-width="2"/>
+    <text x="150" y="384" text-anchor="middle" font-size="17" font-weight="bold" fill="#2f6b4f">Zero</text>
+    <rect x="24" y="420" width="252" height="70" rx="10" fill="#eef1f8" stroke="#5a6fa8"/>
+    <text x="150" y="446" text-anchor="middle" font-size="13" fill="#23305a">Scale not connected.</text>
+    <text x="150" y="468" text-anchor="middle" font-size="13" fill="#23305a">Trying again in 4 s (attempt 3 of 5)</text>
+    <text x="150" y="520" text-anchor="middle" font-size="12" fill="#555">After 5 failed attempts: a Reconnect button</text>
+    <text x="150" y="625" text-anchor="middle" font-size="12" fill="#555">States: NEEDS_ZERO, then DISCONNECTED</text>
+  </g>
+
+  <!-- Phone 3: WRONG_SCALE -->
+  <g transform="translate(680,50)">
+    <rect x="0" y="0" width="300" height="640" rx="28" fill="#fff" stroke="#555" stroke-width="2"/>
+    <rect x="12" y="40" width="276" height="40" fill="#faf7f2" stroke="#ddd"/>
+    <text x="24" y="65" font-size="13" fill="#2f6b4f">&lt; Back</text>
+    <text x="110" y="65" font-size="15" font-weight="bold" fill="#2b2b2b">Weigh</text>
+    <rect x="24" y="152" width="252" height="150" rx="16" fill="#fdeeee" stroke="#a33"/>
+    <text x="150" y="215" text-anchor="middle" font-size="18" font-weight="bold" fill="#5a1010">[x] This is not your scale.</text>
+    <text x="150" y="250" text-anchor="middle" font-size="13" fill="#5a1010">This scale is H30K0533.</text>
+    <text x="150" y="272" text-anchor="middle" font-size="13" fill="#5a1010">Your scale is H30K0417.</text>
+    <text x="150" y="330" text-anchor="middle" font-size="13" fill="#333">No weight can be added from this scale.</text>
+    <rect x="24" y="350" width="252" height="56" rx="12" fill="#fff" stroke="#a33" stroke-width="2"/>
+    <text x="150" y="384" text-anchor="middle" font-size="17" font-weight="bold" fill="#a33">Disconnect</text>
+    <text x="150" y="432" text-anchor="middle" font-size="13" fill="#2f6b4f" text-decoration="underline">Type the weight instead</text>
+    <rect x="24" y="452" width="252" height="140" rx="10" fill="#fff" stroke="#bbb"/>
+    <text x="36" y="474" font-size="12" font-weight="bold" fill="#333">Type the weight</text>
+    <rect x="36" y="484" width="228" height="30" rx="6" fill="#fff" stroke="#999"/>
+    <text x="44" y="504" font-size="12" fill="#999">Grams (1 to 30,000)</text>
+    <text x="36" y="534" font-size="12" fill="#333">Reason:</text>
+    <text x="36" y="552" font-size="11" fill="#555">( ) Scale not charged   ( ) Scale broken</text>
+    <text x="36" y="570" font-size="11" fill="#555">( ) Item too big for the hook</text>
+    <text x="36" y="586" font-size="11" fill="#555">( ) No Bluetooth signal</text>
+    <text x="150" y="625" text-anchor="middle" font-size="12" fill="#555">State: WRONG_SCALE</text>
+  </g>
+</svg>
